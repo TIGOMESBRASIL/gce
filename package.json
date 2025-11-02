@@ -1,0 +1,14 @@
+{
+  "name": "gee-ndvi-api",
+  "version": "1.0.0",
+  "description": "API Google Earth Engine NDVI para uso com o Bolt",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@google/earthengine": "^0.1.352",
+    "express": "^4.18.2"
+  }
+}
